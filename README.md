@@ -1,0 +1,3 @@
+Developed a full-stack real-time chat application using the MERN stack and Socket.io, enabling users to communicate instantly through secure and scalable chat rooms. Implemented Firebase Authentication for secure email/password login and profile management, including avatar customization via DiceBear API. Designed a responsive and modern UI using React and TailwindCSS with dark mode support. Built RESTful APIs using Node.js and Express, and integrated MongoDB for efficient storage of users, chat rooms, and messages. Enabled real-time messaging, online/offline user tracking, and emoji support using Socket.io.
+
+Tech Stack: React, TailwindCSS, Node.js, Express.js, MongoDB, Firebase Auth, Socket.io
